@@ -38,9 +38,14 @@ Thus, the factorial of a given number was successfully calculated using both ite
      PRACTICAL-5
 Summary
 The Knapsack Problem was implemented using Dynamic Programming to find the maximum value within a given weight capacity. DP stores solutions to smaller subproblems and uses them to build the final optimal solution.
-
 Conclusion
 Dynamic Programming provides an efficient and optimal solution to the Knapsack Problem, reducing repeated calculations and improving performance compared with the recursive approach.
+
+  PRACTICAL-6
+
+**Conclusion: Matrix Chain Multiplication**
+
+Matrix Chain Multiplication is an important dynamic programming technique used to find the most efficient way to multiply a sequence of matrices. It reduces the total number of scalar multiplications by finding the optimal order of multiplication. The algorithm uses a cost table and a split table to calculate the minimum multiplication cost. It avoids unnecessary calculations and improves computational efficiency. Its time complexity is \\(O(n^3)\\) and space complexity is \\(O(n^2)\\). This technique is useful in scientific computing, data processing, and mathematical applications. Thus, Matrix Chain Multiplication helps optimize matrix operations and reduces computational cost.
 
 
                               practical-7
