@@ -63,9 +63,21 @@ The choice between BFS and DFS depends on the problem requirements and the struc
 Conclusion
 BFS and DFS are efficient and widely used techniques for traversing graphs. BFS is preferable when level-wise exploration or the shortest path in an unweighted graph is required, while DFS is suitable when deep exploration and backtracking are needed. Understanding both algorithms provides a strong foundation for solving graph-related problems in computer science.
 
-PRACTICAL-9
+PRACTICAL_9
 
 Implementation of Prim’s Algorithm for finding the Minimum Spanning Tree of a weighted graph. The program uses an adjacency matrix and a greedy approach to select the minimum-weight edge connecting a selected vertex to an unselected vertex. The MST contains `V-1` edges, with a total minimum cost of **16** for the given graph.
          conclusion 
  Thus, **Prim’s Algorithm** was successfully implemented to find the **Minimum Spanning Tree (MST)** of the given weighted graph. The algorithm selects the minimum-cost edge at each step while avoiding cycles. For the given graph, the MST contains **4 edges** with a **total minimum cost of 16**. This practical demonstrates the application of the **greedy approach** in solving graph optimization problems.
 
+ PRACTICAL-10 
+ 
+Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a weighted graph. It selects edges in increasing order of weight without forming cycles. The minimum total cost in the given example is 19.
+
+PRACTICAL_11
+
+Floyd-Warshall Algorithm
+Floyd-Warshall Algorithm is used to find the shortest distances between all pairs of vertices in a graph. It uses dynamic programming to update distances through intermediate vertices. The given example has no negative weight cycle.
+
+PRACTICAL_12
+Travelling Salesman Problem
+TSP finds the minimum-cost route that visits every city exactly once and returns to the starting city. It uses dynamic programming to calculate the optimal route. The minimum travelling cost in the given example is 80.
